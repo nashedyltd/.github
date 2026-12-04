@@ -1,6 +1,6 @@
 # Nashedy — Building the Sovereign Future through Technology and Science
 
-We conduct deep technical research, engineer low-level systems programming tools, and deploy resilient hardware-software ecosystems. Headquartered in Taraba State, Nigeria, Nashedy Ltd designs high-performance infrastructure that connects deterministic software engineering with critical human and business needs globally.
+We conduct deep technical research, engineer low-level systems programming tools, and deploy resilient hardware-software ecosystems. Headquartered in Abuja, Nigeria, Nashedy Ltd designs high-performance infrastructure that connects deterministic software engineering with critical human and business needs globally.
 
 Our core focus has evolved beyond standard web application interfaces into deep tech development, offline-first infrastructure stability, and programming language design.
 
@@ -11,7 +11,7 @@ Our core focus has evolved beyond standard web application interfaces into deep 
 ### The Ovie Programming Language
 Ovie is our flagship systems programming language designed for high-performance, direct memory management, and deterministic execution. It bridges the gap between low-level hardware control and accessible, culture-infused natural syntax (including localized primitives like `seeAm`).
 
-- **Official Codebase & Compiler:** Distributed under the open-source MIT License at [github.com/southwarridev/ovie](https://github.com/southwarridev/ovie)
+- **Official Codebase & Compiler:** Distributed under the open-source MIT License at [github.com/ovie-lang/ovie](https://github.com/ovie-lang/ovie)
 - **Infrastructure & Core Registries:** Fully hosted, maintained, and backed natively by the self-hosted infrastructure of Nashedy Ltd.
 
 ---
